@@ -1,0 +1,36 @@
+## Making Meatloaf
+
+Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You only need:
+
+* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 0 USD
+
+* DIN 5 Male IEC connector with hood
+
+* Cat 5/6 Network cable
+
+* Micro USB power source (computer or adapter)
+
+* Optional: A device container
+
+## The Schematic
+
+Here's how you wire it up.
+
+<img width="660" alt="image" src="https://github.com/idolpx/meatloaf/assets/15715523/8d003b07-ce3d-423b-afc0-cf29d6cb197c">
+
+The Din connector shows the solder side. Most connectors have numbers on the pins. Look for those first.
+
+## 3D Print A Case (optional)
+
+To keep your meatloaf device save and cool, 3d print this case. 
+
+![PXL_20231229_004836659_small](https://github.com/idolpx/meatloaf/assets/15715523/027d5d97-ac41-48c8-baed-e50ffa10d630)
+
+https://www.thingiverse.com/thing:6405289
+
+## Adding the Special Sauce
+
+To create the firmware for the device, you'll need Visual Studio Code (free) https://code.visualstudio.com/ and the Platform IO Plugin. You can add the plugin by searching for it after installing Visual Studio Code.
+
+
+
