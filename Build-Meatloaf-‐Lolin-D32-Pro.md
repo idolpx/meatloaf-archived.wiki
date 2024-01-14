@@ -57,7 +57,7 @@ The Din connector shows the solder side. Most connectors have numbers on the pin
  
 ## 3D Print A Case (optional)
 
-To keep your meatloaf device save and cool, 3d print this case. 
+To keep your meatloaf device safe and cool, 3d print this case. 
 
 ![PXL_20231229_004836659_small](https://github.com/idolpx/meatloaf/assets/15715523/027d5d97-ac41-48c8-baed-e50ffa10d630)
 
