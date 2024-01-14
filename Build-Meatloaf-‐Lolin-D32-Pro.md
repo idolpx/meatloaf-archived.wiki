@@ -46,12 +46,12 @@ Here is another view of the connector - this is looking into the pins from the o
 * Sidecutters or wire strippers or a sharp knife.
 
 *Instructions*
-* Cut your serial cable in half and remove about 5 cm of outside insulation to expose the inner wires. Keep the other half of the cable for future projects or modifications to your meatloaf.
-* Use your sidecutters, strippers etc. to expose about 3cm of bare conductor on each wire.
+* Cut your serial cable in half and remove about 10 cm of outside insulation to expose the inner wires. Keep the other half of the cable for future projects or modifications to your meatloaf.
+* Use your sidecutters, strippers etc. to expose about 5mm of bare conductor on each wire.
 * Use your multimeter or screwdriver to identify the correct wire for each plug connection shown in the above diagram and write down the numbers and colours. 
 * Screw each wire in numeric sequence (according to the commodore connector) to one of the positions on your mains cable block.
 * Cut the female connectors off one end of each of your dupont wires. You might want to leave the wire which will connect to the ESP32's ground connection a little longer than the others as it has further to go across the board.
-* Strip about 6cm of insulation from each wire and fold the bare strands in half so that they double over and provide a bit more resistance to breaking.
+* Strip about 10mm of insulation from each wire and fold the bare strands in half so that they double over and provide a bit more resistance to breaking.
 * Screw these wires into your cable block - if you are lucky, you can sync colours with those from the serial cable. Use the serial cable numbering and colors you wrote down earlier to make sure you know how each dupont connector relates to the serial plug wiring.
 * Double check all your work and make any necessary wiring corrections.
 * Plug your dupont connectors onto your ESP32 board, referring to the wiring diagram above.
