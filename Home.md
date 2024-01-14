@@ -12,7 +12,7 @@ So lets get started.
 First, you need to build your device. You can use a [ESP32 device](https://github.com/idolpx/meatloaf) or a [LOLIN D32 PRO](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf-%E2%80%90Lolin-D32-Pro) (strongly suggested).
 
 ## Consuming the Meatloaf
-Here you will find everything your Meatloaf can do, and "when it wont do that".
+Here you will find [everything your Meatloaf can do](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf), and "when it wont do that".
 
 ## Feeding your Meatloaf
 This page will show you how to set up your own [Meatloaf server](https://github.com/idolpx/meatloaf/wiki/Meatloaf-Server-Setup-and-Configuation) to feed it an ever increasing list of games/utilities/demos and fun stuff. **Wanna visually track the ISS real time on your Commodore 64 ?** Let me show you how.
