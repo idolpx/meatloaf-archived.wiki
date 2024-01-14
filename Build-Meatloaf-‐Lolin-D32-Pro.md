@@ -33,22 +33,27 @@ The Din connector shows the solder side. Most connectors have numbers on the pin
 
 **If you don't fancy doing any soldering, you can lash up a cable for your meatloaf as follows - you'll need:**
 
+*NB: This assumes your ESP32 board has male header pins fitted. If not, darn, you will have to do some soldering!*
+
 * A commodore serial interface cable (from your favourite supplier or auction site).
 * 6 female dupont patch cables, or tear off a strip of 6 wires from a ribbon cable with female dupont connectors. About 5-10cm in length. (suppliers as above).
 * A 6-way mains cable connector block (or 6 connectors cut from a strip of 10). (Your local hardware store or online).
 * A multimeter or an electrical continuity testing (LED) screwdriver to test the wiring.
 * Sidecutters or wire strippers or a sharp knife.
 
+*Instructions*
 * Cut your serial cable in half and remove about 5 cm of outside insulation to expose the inner wires. Keep the other half of the cable for future projects or modifications to your meatloaf.
 * Use your sidecutters, strippers etc. to expose about 3cm of bare conductor on each wire.
-* Use your multimeter to identify the correct wire for each plug connection shown in the above diagram and write down the numbers and colours. 
+* Use your multimeter or screwdriver to identify the correct wire for each plug connection shown in the above diagram and write down the numbers and colours. 
 * Screw each wire in numeric sequence (according to the commodore connector) to one of the positions on your mains cable block.
-* Cut the female connectors off one end of each of your dupont wires.
+* Cut the female connectors off one end of each of your dupont wires. You might want to leave the wire which will connect to the ESP32's ground connection a little longer than the others as it has further to go across the board.
 * Strip about 6cm of insulation from each wire and fold the bare strands in half so that they double over and provide a bit more resistance to breaking.
 * Screw these wires into your cable block - if you are lucky, you can sync colours with those from the serial cable. Use the serial cable numbering and colors you wrote down earlier to make sure you know how each dupont connector relates to the serial plug wiring.
 * Double check all your work and make any necessary wiring corrections.
 * Plug your dupont connectors onto your ESP32 board, referring to the wiring diagram above.
 * You are now setup with a meatloaf ready to be programmed (if not already done) and plugged into the serial port on your computer.
+
+*If you have a soldering iron and some heat shrink sleeving, you can do away with the cable block and make a neater cable.*
  
 ## 3D Print A Case (optional)
 
