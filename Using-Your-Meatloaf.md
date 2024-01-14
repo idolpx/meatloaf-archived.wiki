@@ -35,11 +35,12 @@ This is equivalent of inserting a disk into your Commodore drive. From here, Mea
     RUN
 
 ### Loading a disk image from your meatloaf device
-If you installed an SD card in your Meatloaf, it's the default drive on your system. You treat just like any Commodore drive.
+By default, Meatloaf's flash file system will be available from root "/".  You can get a directory listing using standard commands.
 
     LOAD "$",8
     LIST
 
+If you have an SD card installed it will show up as a directory named "SD".  You can change into a directory by loading it like you would a file.
 
 ### Using Meatloaf's Server
 The creator of Meatloaf has set up a dedicated server that you can use with your device: Meatloaf.CC. Meatloaf is capable of using shortcuts to servers to allow faster keyboard entry. The shortened Meatloaf.CC server name is called "ML". To retrieve a directory of the Meatloaf server, simply use the directory command with the shortened name and a colon. Make sure you're connected to the internet of course.
