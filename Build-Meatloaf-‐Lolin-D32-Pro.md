@@ -49,7 +49,15 @@ Next clone this meatloaf-special repository:
 
     https://github.com/idolpx/meatloaf-specialty
 
-Install your SD card and connect your device to the computer using a microusb cable. The device should be recognized and will be correctly identified in the our computers device manager under COM / SERIAL devices. If it is not correctly identified, goto this page and install the device driver.  https://www.wemos.cc/en/latest/ch340_driver.html 
+Install your SD card and connect your device to the computer using a microusb cable. The device should be recognized and will be correctly identified in the our computers device manager under COM / SERIAL devices. If it is not correctly identified, go to this page and install the device driver.  https://www.wemos.cc/en/latest/ch340_driver.html 
+In case the page is down, here are the drivers:
+
+    Windows 
+[CH341SER_WIN_3.5 (1).ZIP](https://github.com/idolpx/meatloaf/files/13930373/CH341SER_WIN_3.5.1.ZIP)
+
+    Mac
+[CH341SER_MAC_1.5.ZIP](https://github.com/idolpx/meatloaf/files/13930376/CH341SER_MAC_1.5.ZIP)
+
 
 Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
 
