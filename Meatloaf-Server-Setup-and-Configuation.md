@@ -80,7 +80,7 @@ If adding mime types within the the IIS manager or CPANEL, add the following typ
 
     .bas .prg .p00 .bin .rom .crt .bbt .d8b .dfi .rp9 .d64 .d71 .d80 .d81 .d82 .d90 .dnp .g41 .g64 .g71 .nib .nbz .t64 .tcrt .tap .htap
 
-##Testing
+## Testing
 After the script is installed and the mimetypes set up, you can now utilize your server. Copy some files to the directory where the script lives and start playing! The following will load a directory listing of supported files on your server:
 
     LOAD "https://<your-server-name>/<your-file-directory>",8
