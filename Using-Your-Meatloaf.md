@@ -16,7 +16,7 @@ After It connects, it will persist on future reboots. To verify you're connected
 
     LOAD"ML:$",8  // This will load the file directory on the Meatloaf server
 
-## Load Some Stuff
+## Load some stuff
 
 Loading software from Meatloaf is very easy. You simply load programs as you would from a regular Commodore disk drive, with a few additions depending on where or how the files are stored. If you've changed your drive number in the configuration, please substitute the examples below with your chosen device.
 
