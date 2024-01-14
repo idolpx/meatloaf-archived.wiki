@@ -9,7 +9,7 @@ So lets get started.
 
 ## Making a Meatloaf
 
-First, you need to build your device. You can use a ESP32 devoce or a [LOLIN D32 PRO](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf-%E2%80%90Lolin-D32-Pro) (strongly suggested).
+First, you need to build your device. You can use a [ESP32 device](https://github.com/idolpx/meatloaf) or a [LOLIN D32 PRO](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf-%E2%80%90Lolin-D32-Pro) (strongly suggested).
 
 ## Consuming the Meatloaf
 Here you will find everything your Meatloaf can do, and "when it wont do that".
