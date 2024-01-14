@@ -1,4 +1,4 @@
-One of the powerful features of the Meatloaf project is the ability to host files on your own server. You would only need some accessible server space and a web server running Apache or IIS. IIS configurations require PHP. **T**his is only needed if you want to host files on a server. This isn't required for using a Meatloaf device.**
+One of the powerful features of the Meatloaf project is the ability to host files on your own server. You would only need some accessible server space and a web server running Apache or IIS. IIS configurations require PHP. **T**his is only needed if you want to host files on a server.  **This isn't required for using a Meatloaf device.**
 
 ## The Server Script
 Download this PHP script and place it in the folder where your program files are located. Rename the script to index.php
