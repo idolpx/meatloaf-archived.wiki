@@ -31,6 +31,10 @@ Here's how you wire it up.
 
 The Din connector shows the solder side. Most connectors have numbers on the pins. Look for those first. Use the wire from cat 5/6 cable and solder the ends to the Din connector and to the Vias on the board. Dont forget the ground pin.
 
+Here is another view of the connector - this is looking into the pins:
+
+![Serial-6-C64](https://github.com/idolpx/meatloaf/assets/19429471/01afa6c9-d57b-43ce-b710-f953fd89c431)
+
 **If you don't fancy doing any soldering, you can lash up a cable for your meatloaf as follows - you'll need:**
 
 *NB: This assumes your ESP32 board has male header pins fitted. If not, darn, you will have to do some soldering!*
