@@ -1,11 +1,11 @@
 # Its time to have fun!
 
-You have been patient and acquired the parts from China and built and tested your device. Now we're going to show you what it can do.
+You have been patient and acquired the parts from China (or nearer to home) and built and tested your device. Now we're going to show you what it can do.
 
 ![BeFunky-collage](https://github.com/idolpx/meatloaf/assets/15715523/e3423faa-e72c-4bbe-aece-d955c2208029)
 
 ## Connect to your WiFi
-If you configured your platformio.ini file, you can skip this step, however if you need to connect to your WiFi, use the following Commodore basic command:
+If you configured your platformio.ini file, you can skip this step, however if you need to connect to your WiFi, use the following Commodore BASIC command:
 
     OPEN1,30,15,"SETSSID:MYSSID,MYPASSWORD";CLOSE1
 
@@ -51,7 +51,7 @@ The creator of Meatloaf has set up a dedicated server that you can use with your
 
 
 ## Traverse your file system
-To navigate the file structure of your meatloaf device or any server set up to stream content to Meatload, you can use these commands to move through directories.
+To navigate the file structure of your meatloaf device or any server set up to stream content to Meatloaf, you can use these commands to move through directories.
 
 
 ![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
