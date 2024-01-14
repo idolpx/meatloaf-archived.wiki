@@ -3,7 +3,7 @@
 
 # Welcome to the Meatloaf Wiki.
 
-Here you will information building and using one of the most exciting devices to be implemented on Commodore computers. Meatloaf is the expansion of Fujiloaf which the Commodore version of Fujinet. Fujiloaf and Meatloaf are being worked on simultaneously. Meatloaf will have added capabilities specific to Commodore computers. The features are ever changing and in heavy beta, but you WILL enjoy what's available.
+Here you will information building and using one of the most exciting devices to be implemented on Commodore computers. Meatloaf is the expansion of Fujiloaf which is the Commodore version of Fujinet. Fujiloaf and Meatloaf are being worked on simultaneously. Meatloaf will have added capabilities specific to Commodore computers. The features are ever changing and in heavy beta, but you WILL enjoy what's available.
 
 So lets get started.
 
