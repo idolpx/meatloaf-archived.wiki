@@ -2,24 +2,24 @@
 
 Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You only need:
 
-* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 10 USD https://www.aliexpress.us/item/2251832696801305.html (check Amazon, it may be cheaper and would ship faster)
+* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 10 USD https://www.aliexpress.us/item/2251832696801305.html (check Amazon first, it may be cheaper and would ship faster)
 
-* DIN 5 Male IEC connector with hood
+* DIN 5 male IEC connector with hood
 
-* Cat 5/6 Network cable (no ends needed)
+* Cat 5/6 network cable (no ends needed)
 
 * Micro USB power source (computer or adapter)
 
 * Fat formatted SD Card 
 
-* Optional: A device container
+* Optional: a device container
 
 ## The Schematic
 
 The main ingredient this Meatloaf device is the LOLIN D32 PRO Board. It features are:
 * ESP 32
-* An SD Card slot
-* Bluetooth Connectivity
+* An SD card slot
+* Bluetooth connectivity
 * WiFi
 * A TFT port!
 
@@ -66,4 +66,4 @@ Lastly, scroll down to the Platform section and select "Upload Filesystem Image"
 ![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/2b870989-e35f-4bbe-ad3e-2eb6c932a204)
 
 # You're Done!
-Now go check out Meatloaf Operation to learn how consume your new Meatloaf.
+Now go check out "Meatloaf Operation" to learn how consume your new Meatloaf.
