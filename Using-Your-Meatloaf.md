@@ -2,6 +2,8 @@
 
 You have been patient and acquired the parts from China and built and tested your device. Now we're going to show you what it can do.
 
+![BeFunky-collage](https://github.com/idolpx/meatloaf/assets/15715523/e3423faa-e72c-4bbe-aece-d955c2208029)
+
 ## Connect to your WiFi
 If you configured your platformio.ini file, you can skip this step, however if you need to connect to your WiFi, use the following Commodore basic command:
 
