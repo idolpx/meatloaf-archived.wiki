@@ -3,13 +3,17 @@
 
 # Welcome to the Meatloaf Wiki.
 
-Here you will find information on building and using one of the most exciting devices to be implemented on Commodore computers.  Meatloaf firmware features are ever changing and in heavy beta, but you WILL enjoy what's available.  A modified version of Meatloaf is being used for the Commodore specific version of FujiNet as well.
+Here you will find information on building and using one of the most exciting devices to be implemented on Commodore computers.  
+
+Meatloaf firmware features are ever changing and in heavy beta, but you WILL enjoy what's available.  
+
+A modified version of Meatloaf is being used for the Commodore specific version of FujiNet as well.
 
 So lets get started.
 
 ## Making a Meatloaf
 
-First, you need to build your device. You can use a [ESP32 device](https://github.com/idolpx/meatloaf) or a [LOLIN D32 PRO](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf-%E2%80%90Lolin-D32-Pro) (strongly suggested).
+First, you need to build your device. You'll need an ESP32 board - preferably a LOLIN D32 PRO. Once you're ready to make your meatloaf, [head over here](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf-%E2%80%90Lolin-D32-Pro) for build instructions.
 
 ## Consuming the Meatloaf
 Here you will find [everything your Meatloaf can do](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf), and "when it wont do that".
