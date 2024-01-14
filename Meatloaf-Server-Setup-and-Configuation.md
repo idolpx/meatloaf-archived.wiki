@@ -9,6 +9,9 @@ Download this PHP script and place it in the folder where your program files are
 Add the following entries to the .htaccess file and place it in the root of your web server. This will also add Meatloaf's supported mime types
 
     RewriteEngine on
+    RewriteCond %{REQUEST_FILENAME}/index.prg -f
+    RewriteRule ^(.*)$ $1/index.prg
+    RewriteCond %{REQUEST_FILENAME} -d
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^.*$ /index.php [L,QSA]
     AddType application/octet-stream .bas .prg .p00
