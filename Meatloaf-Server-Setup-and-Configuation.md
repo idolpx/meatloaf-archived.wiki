@@ -83,6 +83,6 @@ If adding mime types within the the IIS manager or CPANEL, add the following typ
 ##Testing
 After the script is installed and the mimetypes set up, you can now utilize your server. Copy some files to the directory where the script lives and start playing! The following will load a directory listing of supported files on your server:
 
-    LOAD "https://<your-server-name>/<yourfiles>",8
+    LOAD "https://<your-server-name>/<your-file-directory>",8
 
 Note: Soon you will be able to add a short name to the Meatloaf master listing to allow easier access to your server. Stay Tuned.
