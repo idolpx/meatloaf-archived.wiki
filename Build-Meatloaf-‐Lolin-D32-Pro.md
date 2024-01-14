@@ -70,5 +70,29 @@ Lastly, scroll down to the Platform section and select "Upload Filesystem Image"
 
 ![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/2b870989-e35f-4bbe-ad3e-2eb6c932a204)
 
+#### Changing device ID
+
+By default, your meatloaf is set to device ID #8, just like the good-old Commodore disk drive. If you want to change the ID so you can use your meatloaf in conjunction with other devices, you can change its ID in the main.cpp file, at approximately line 132:
+
+```
+// Add devices to bus
+       FileSystem *ptrfs = fnSDFAT.running() ? (FileSystem *)&fnSDFAT : (FileSystem *)&fsFlash;
+        iecPrinter::printer_type ptype = iecPrinter::printer_type::PRINTER_COMMODORE_MPS803; // temporary
+        Serial.printf("Creating a default printer using %s storage and type %d\r\n", ptrfs->typestring(), ptype);
+        iecPrinter *ptr = new iecPrinter(ptrfs, ptype);
+        fnPrinters.set_entry(0, ptr, ptype, Config.get_printer_port(0));
+        Serial.print("Printer "); IEC.addDevice(ptr, 4); // add as device #4 for now
+
+//        Serial.print("Disk "); IEC.addDevice(new iecDrive(), 8);
+        Serial.print("Disk "); IEC.addDevice(new iecDrive(), 9);
+        Serial.print("Network "); IEC.addDevice(new iecNetwork(), 16);
+        Serial.print("CPM "); IEC.addDevice(new iecCpm(), 20);
+        Serial.print("Voice "); IEC.addDevice(new iecVoice(), 21);
+        Serial.print("Meatloaf "); IEC.addDevice(new iecMeatloaf(), 30);
+```
+The above shows the config line for device #8 commented out and a new line added, setting the device ID to #9.
+
+If you change this setting, you will need to recompile and reupload your code to your ESP32 board.
+
 # You're Done!
 Now go check out ["Using Your Meatloaf"](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf) to learn how consume your new Meatloaf.
