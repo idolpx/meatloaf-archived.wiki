@@ -2,7 +2,7 @@
 
 Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You only need:
 
-* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 10 USD https://www.aliexpress.us/item/2251832696801305.html (check Amazon first, it may be cheaper and would ship faster)
+* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 10 USD https://www.aliexpress.us/item/2251832696801305.html (check Amazon first, it may be cheaper and would ship faster). This board is a WROVER (rather than WROOM) variant, with additional external RAM to support the ESP32 chip. Bear this in mind if you use another type of ESP32 board as you may have application or performance issues without the extra RAM.
 
 * DIN-6 connector (DIN 45322) male IEC connector with hood
 
