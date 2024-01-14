@@ -79,3 +79,10 @@ IIS can be configured using the IIS manager program, CPANEL on your host or you 
 If adding mime types within the the IIS manager or CPANEL, add the following types as "application/octet-stream" (binary files)
 
     .bas .prg .p00 .bin .rom .crt .bbt .d8b .dfi .rp9 .d64 .d71 .d80 .d81 .d82 .d90 .dnp .g41 .g64 .g71 .nib .nbz .t64 .tcrt .tap .htap
+
+##Testing
+After the script is installed and the mimetypes set up, you can now utilize your server. Copy some files to the directory where the script lives and start playing! The following will load a directory listing of supported files on your server:
+
+    LOAD "https://<your-server-name>/<yourfiles>",8
+
+Note: Soon you will be able to add a short name to the Meatloaf master listing to allow easier access to your server. Stay Tuned.
