@@ -61,4 +61,9 @@ In case the page is down, here are the drivers:
 
 Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
 
+Lastly, scroll down to the Platform section and select "Upload Filesystem Image".
 
+![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/2b870989-e35f-4bbe-ad3e-2eb6c932a204)
+
+# You're Done!
+Now go check out Meatloaf Operation to learn how consume your new Meatloaf.
