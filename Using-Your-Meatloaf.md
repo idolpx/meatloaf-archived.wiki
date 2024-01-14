@@ -16,9 +16,18 @@ After It connects, it will persist on future reboots. To verify you're connected
 
 ## Traverse your files
 
+
+![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
+
+### FB64 File Browser
+
+![PXL_20231229_050144804](https://github.com/idolpx/meatloaf/assets/15715523/df15992b-e4b1-4ce5-b4f2-24e0d258e174)
+
+The Meatloaf filesystem includes a modified version of the CBM File Browser
+
 ## Load Some Stuff
 
-## Connect the Meatloaf's Server
+## Connect to Meatloaf's Server
 
 ## Connect to other servers
 
