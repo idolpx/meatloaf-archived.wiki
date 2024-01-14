@@ -10,6 +10,7 @@ If you configured your platformio.ini file, you can skip this step, however if y
     OPEN1,30,15,"SETSSID:MYSSID,MYPASSWORD";CLOSE1
 
 Replace MYSSID and MYPASSWORD with your SSID and Password
+If your SSID/PASSWORD includes characters you can't type on a Commodore keyboard you can URL Encode those characters and Meatloaf will decode them automatically.
 
 After It connects, it will persist on future reboots. To verify you're connected, try to connect to the Meatloaf.cc server on the internet. It's programmed in shorthand on your device.
 
