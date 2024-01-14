@@ -32,5 +32,8 @@ https://www.thingiverse.com/thing:6405289
 
 To create the firmware for the device, you'll need Visual Studio Code (free) https://code.visualstudio.com/ and the Platform IO Plugin. You can add the plugin by searching for it after installing Visual Studio Code.
 
+![2024-01-13 23_05_47-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/7b65460b-0761-4544-8a55-088b642b98ab)
+
+Next pull down the meatloaf-special repository
 
 
