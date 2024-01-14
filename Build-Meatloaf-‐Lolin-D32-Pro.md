@@ -58,6 +58,11 @@ In case the page is down, here are the drivers:
     Mac
 [CH341SER_MAC_1.5.ZIP](https://github.com/idolpx/meatloaf/files/13930376/CH341SER_MAC_1.5.ZIP)
 
+### Configuring
+A vital step is configuring the parameters in the platform.ini file. Find the **platformio.ini.sample** file and copy it to **platformio.ini**. This is the file we're going to edit properly address the device and to enable some other features. Make sure "environment = lolin-d32-pro" is uncommented. Next make sure "flash_size = 16mb" is uncommented. Uncommenting means the semi colon (;) is not in front of the option. Optionally, you can add your wifi_ssid and wifi_pass to the file. These can be changed using the Commodore "Open" command (see the operation page) and will be persisted on the device between boots. Open the file in your favorite text editor or within the visual studio code text editor. Make or verify any changes and save the file. Platform IO will then perform some actions to prepare for compilation.
+
+![2024-01-14 01_01_21-platformio ini sample - Notepad](https://github.com/idolpx/meatloaf/assets/15715523/f027cf05-5725-4c3e-86ca-0cc48574b02c)
+
 
 Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
 
