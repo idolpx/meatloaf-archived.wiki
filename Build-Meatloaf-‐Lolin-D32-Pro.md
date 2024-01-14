@@ -66,4 +66,4 @@ Lastly, scroll down to the Platform section and select "Upload Filesystem Image"
 ![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/2b870989-e35f-4bbe-ad3e-2eb6c932a204)
 
 # You're Done!
-Now go check out "Meatloaf Operation" to learn how consume your new Meatloaf.
+Now go check out "Using Your Meatloaf" to learn how consume your new Meatloaf.
