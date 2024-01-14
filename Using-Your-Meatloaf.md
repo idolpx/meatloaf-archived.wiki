@@ -39,6 +39,12 @@ If you installed an SD card in your Meatloaf, it's the default drive on your sys
 
 
 ### Using Meatloaf's Server
+The creator of Meatloaf has set up a dedicated server that you can use with your device: Meatloaf.CC. Meatloaf is capable of using shortcuts to servers to allow faster keyboard entry. The shortened Meatloaf.CC server name is called "ML". To retrieve a directory of the Meatloaf server, simply use the directory command with the shortened name and a colon. Make sure you're connected to the internet of course.
+
+    LOAD"ML:$",8
+
+### Connect to other servers
+
 
 ## Traverse your file system
 To navigate the file structure of your meatloaf device or any server set up to stream content to Meatload, you can use these commands to move through directories.
@@ -53,6 +59,6 @@ To navigate the file structure of your meatloaf device or any server set up to s
 The Meatloaf filesystem includes a modified version of the CBM File Browser
 
 
-## Connect to other servers
+
 
 ## Connect to BBSes
