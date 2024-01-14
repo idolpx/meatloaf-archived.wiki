@@ -58,6 +58,8 @@ Here is another view of the connector - this is looking into the pins from the o
 * You are now setup with a meatloaf ready to be programmed (if not already done) and plugged into the serial port on your computer.
 
 *If you have a soldering iron and some heat shrink sleeving, you can do away with the cable block and make a neater cable.*
+
+Another variant is to prepare the half-Commodore cable as above and attach a 6-way female dupont connector to the bare wire end, to match the order that the wires need to connect to the ESP32. This looks neat, but does need a crimp tool and crimp connectors. Also, be aware that the pins used on the ESP32 board may change so the connector is no longer wired to match.
  
 ## 3D Print A Case (optional)
 
