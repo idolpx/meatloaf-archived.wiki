@@ -13,8 +13,32 @@ After It connects, it will persist on future reboots. To verify you're connected
 
     LOAD"ML:$",8  // This will load the file directory on the Meatloaf server
 
+## Load Some Stuff
 
-## Traverse your files
+Loading software from Meatloaf is very easy. You simply load programs as you would from a regular Commodore disk drive, with a few additions depending on where or how the files are stored. If you've changed your drive number in the configuration, please substitute the examples below with your chosen device.
+
+### Loading a program from a web server
+
+    LOAD"HTTPS://LOADRUN64.COM/D64/SNOW.PRG",8
+    RUN
+
+### Loading a disk image from a web server.
+
+    LOAD"HTTPS://LOADRUN64.COM/D64/SPACEDEMO.D64",8
+
+This is equivalent of inserting a disk into your Commodore drive. From here, Meatloaf will return the file listing from inside the disk image. To verify just use the LIST command. From here simply issue the standard LOAD command to load the program.
+
+    LOAD "*",8,1
+    RUN
+
+### Loading a disk image from your meatloaf device
+If you installed an SD card in your Meatloaf, it's the default drive on your system. You treat just like any Commodore drive.
+
+    LOAD "$",8
+    LIST
+
+## Traverse your file system
+To navigate the file structure of your meatloaf device or any server set up to stream content to Meatload, you can use these commands to move through directories.
 
 
 ![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
@@ -25,7 +49,7 @@ After It connects, it will persist on future reboots. To verify you're connected
 
 The Meatloaf filesystem includes a modified version of the CBM File Browser
 
-## Load Some Stuff
+
 
 ## Connect to Meatloaf's Server
 
