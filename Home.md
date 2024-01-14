@@ -3,7 +3,7 @@
 
 # Welcome to the Meatloaf Wiki.
 
-Here you will information on building and using one of the most exciting devices to be implemented on Commodore computers.  Meatloaf firmware features are ever changing and in heavy beta, but you WILL enjoy what's available.  A modified version of Meatloaf is being used for the Commodore specific version of FujiNet as well.
+Here you will find information on building and using one of the most exciting devices to be implemented on Commodore computers.  Meatloaf firmware features are ever changing and in heavy beta, but you WILL enjoy what's available.  A modified version of Meatloaf is being used for the Commodore specific version of FujiNet as well.
 
 So lets get started.
 
