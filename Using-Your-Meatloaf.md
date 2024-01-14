@@ -37,6 +37,9 @@ If you installed an SD card in your Meatloaf, it's the default drive on your sys
     LOAD "$",8
     LIST
 
+
+### Using Meatloaf's Server
+
 ## Traverse your file system
 To navigate the file structure of your meatloaf device or any server set up to stream content to Meatload, you can use these commands to move through directories.
 
@@ -49,9 +52,6 @@ To navigate the file structure of your meatloaf device or any server set up to s
 
 The Meatloaf filesystem includes a modified version of the CBM File Browser
 
-
-
-## Connect to Meatloaf's Server
 
 ## Connect to other servers
 
