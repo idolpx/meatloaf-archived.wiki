@@ -83,9 +83,14 @@ If adding mime types within the the IIS manager or CPANEL, add the following typ
 
     .bas .prg .p00 .bin .rom .crt .bbt .d8b .dfi .rp9 .d64 .d71 .d80 .d81 .d82 .d90 .dnp .g41 .g64 .g71 .nib .nbz .t64 .tcrt .tap .htap
 
-## Testing
+## Testing and Troubleshooting
 After the script is installed and the mimetypes set up, you can now utilize your server. Copy some files to the directory where the script lives and start playing! The following will load a directory listing of supported files on your server:
 
     LOAD "https://<your-server-name>/<your-file-directory>",8
 
 Note: Soon you will be able to add a short name to the Meatloaf master listing to allow easier access to your server. Stay Tuned.
+
+### Verify Your Mime Types
+To verify that your mime types are installed correctly, drop a .d64 or other supported type into your files directory. You should be able to directly link to the file via your server, which will attempt a download from your browser. If you get a 404 error, your mime types may not have been enabled.
+
+If you get stuck, jump on the Meatloaf discord for assistance.
