@@ -35,7 +35,7 @@ Here is another view of the connector - this is looking into the pins from the o
 
 ![Serial-6-C64](https://github.com/idolpx/meatloaf/assets/19429471/01afa6c9-d57b-43ce-b710-f953fd89c431)
 
-**If you don't fancy doing any soldering, you can lash up a cable for your meatloaf as follows - you'll need:**
+**If you don't fancy doing any soldering, you can lash up a cable for your Meatloaf as follows - you'll need:**
 
 *NB: This assumes your ESP32 board has male header pins fitted. If not, darn, you will have to do some soldering!*
 
@@ -55,7 +55,7 @@ Here is another view of the connector - this is looking into the pins from the o
 * Screw these wires into your cable block - if you are lucky, you can sync colours with those from the serial cable. Use the serial cable numbering and colors you wrote down earlier to make sure you know how each dupont connector relates to the serial plug wiring.
 * Double check all your work and make any necessary wiring corrections.
 * Plug your dupont connectors onto your ESP32 board, referring to the wiring diagram above.
-* You are now setup with a meatloaf ready to be programmed (if not already done) and plugged into the serial port on your computer.
+* You are now setup with a Meatloaf ready to be programmed (if not already done) and plugged into the serial port on your computer.
 
 *If you have a soldering iron and some heat shrink sleeving, you can do away with the cable block and make a neater cable.*
 
@@ -63,7 +63,7 @@ Another variant is to prepare the half-Commodore cable as above and attach a 6-w
  
 ## 3D Print A Case (optional)
 
-To keep your meatloaf device safe and cool, 3d print this case. 
+To keep your Meatloaf device safe and cool, 3d print this case. 
 
 ![PXL_20231229_004836659_small](https://github.com/idolpx/meatloaf/assets/15715523/027d5d97-ac41-48c8-baed-e50ffa10d630)
 
@@ -102,7 +102,7 @@ Lastly, scroll down to the Platform section and select "Upload Filesystem Image"
 
 #### Changing device ID
 
-By default, your meatloaf is set to device ID #8, just like the good-old Commodore disk drive. If you want to change the ID so you can use your meatloaf in conjunction with other devices, you can change its ID in the main.cpp file, at approximately line 132:
+By default, your Meatloaf is set to device ID #8, just like the good-old Commodore disk drive. If you want to change the ID so you can use your Meatloaf in conjunction with other devices, you can change its ID in the main.cpp file, at approximately line 132:
 
 ```
 // Add devices to bus
