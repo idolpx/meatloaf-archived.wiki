@@ -10,6 +10,8 @@ Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You 
 
 * Micro USB power source (computer or adapter)
 
+* Fat formatted SD Card 
+
 * Optional: A device container
 
 ## The Schematic
@@ -43,6 +45,12 @@ To create the firmware for the device, you'll need Visual Studio Code (free) htt
 
 ![2024-01-13 23_05_47-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/7b65460b-0761-4544-8a55-088b642b98ab)
 
-Next pull down the meatloaf-special repository
+Next clone this meatloaf-special repository:
+
+    https://github.com/idolpx/meatloaf-specialty
+
+Install your SD card and connect your device to the computer using a microusb cable. The device should be recognized and will be correctly identified in the our computers device manager under COM / SERIAL devices. If it is not correctly identified, goto this page and install the device driver.  https://www.wemos.cc/en/latest/ch340_driver.html 
+
+Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
 
 
