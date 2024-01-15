@@ -65,13 +65,35 @@ To navigate the file structure of your meatloaf device or any server set up to s
 
 ![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
 
-### FB64 File Browser
+## FB64 File Browser
+
+The Meatloaf filesystem includes a modified version of the [CBM File Browser](https://github.com/0cjs/cbm-filebrowser?tab=readme-ov-file), a powerful tool to navigate online and offline files. 
+
+You can load it locally from the device by typing the following:
+
+    LOAD"FB64",8,1
+
+You can load it from the Meatloaf server using the shorthand command by typing this:
+
+    LOAD"ML:FB64",8,1
+
+Here's how you navigate the user interface.
+
+    [CURSOR/JOY UP]     = Previous entry
+    [CURSOR/JOY DOWN]   = Next entry
+    [CURSOR/JOY RIGHT]  = Next page
+    [CURSOR/JOY LEFT]   = Previous page 
+    [RETURN/FIRE]       = LOAD and RUN
+    [F5]                = Previous page
+    [F6]                = To top
+    [F7]                = Next page
+    [F8]                = To bottom
+    [S]                 = Sort (Enable/Disable)
+    [Q]                 = Quit to basic
+    [BACK SPACE]        = Exit dir
+    [ESC]               = Reset
 
 ![PXL_20231229_050144804](https://github.com/idolpx/meatloaf/assets/15715523/df15992b-e4b1-4ce5-b4f2-24e0d258e174)
-
-The Meatloaf filesystem includes a modified version of the CBM File Browser
-
-
 
 
 ## Connect to BBSes
