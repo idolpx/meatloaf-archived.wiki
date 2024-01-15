@@ -47,8 +47,17 @@ The creator of Meatloaf has set up a dedicated server that you can use with your
 
     LOAD"ML:$",8
 
-### Connect to other servers
+### Load from a from a share 
 
+Load a D64 image on your own Windows/Samba server (all known CBM image formats supported):
+
+    LOAD"SMB://STORAGE/C64/FAVORITES/PIRATES/PIRATES_A.D64/*",8
+
+### Load from a compressed archive
+
+Load a program straight from a D64 image residing inside ZIP archive that is located somewhere on the Internet:
+
+    LOAD"HTTP://C64WAREZ.NET/DROPZONE/FRESH_WAREZ.ZIP/GTA64.D64/START.PRG",8
 
 ## Traverse your file system
 To navigate the file structure of your meatloaf device or any server set up to stream content to Meatloaf, you can use these commands to move through directories.
