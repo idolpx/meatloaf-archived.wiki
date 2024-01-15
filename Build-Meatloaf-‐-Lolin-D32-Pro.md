@@ -29,7 +29,7 @@ Here's how you wire it up.
 
 <img width="660" alt="image" src="https://github.com/idolpx/meatloaf/assets/15715523/8d003b07-ce3d-423b-afc0-cf29d6cb197c">
 
-The Din connector shows the solder side. Most connectors have numbers on the pins. Look for those first. Use the wire from cat 5/6 cable and solder the ends to the Din connector and to the Vias on the board. Dont forget the ground pin.
+The DIN connector shows the solder side. Most connectors have numbers on the pins. Look for those first. Use the wire from cat 5/6 cable and solder the ends to the DIN connector and to the Vias on the board. Dont forget the ground pin.
 
 Here is another view of the connector - this is looking into the pins from the outside:
 
