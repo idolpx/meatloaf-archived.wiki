@@ -16,7 +16,7 @@ Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You 
 
 ## The Schematic
 
-The main ingredient this Meatloaf device is the LOLIN D32 PRO Board. It features are:
+The main ingredient this Meatloaf device is the LOLIN D32 PRO Board. Its features are:
 * ESP 32
 * An SD card slot
 * Bluetooth connectivity
