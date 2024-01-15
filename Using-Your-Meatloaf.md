@@ -73,7 +73,7 @@ You can load it locally from the device by typing the following:
 
     LOAD"FB64",8,1
 
-You can load it from the Meatloaf server using the shorthand command by typing this:
+You can load it from the Meatloaf server using the shorthand name by typing this:
 
     LOAD"ML:FB64",8,1
 
