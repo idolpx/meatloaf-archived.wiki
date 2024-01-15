@@ -33,13 +33,13 @@ The DIN connector shows the solder side. Most connectors have numbers on the pin
 
 Here is another view of the connector - this is looking into the pins from the outside:
 
-![Serial-6-C64](https://github.com/idolpx/meatloaf/assets/19429471/01afa6c9-d57b-43ce-b710-f953fd89c431)
+<img width="322" alt="Cable with dupont socket" src="https://github.com/idolpx/meatloaf/assets/19429471/01afa6c9-d57b-43ce-b710-f953fd89c431">
 
 **If you don't fancy doing any soldering, you can lash up a cable for your Meatloaf as follows - you'll need:**
 
 *NB: This assumes your ESP32 board has male header pins fitted. If not, darn, you will have to do some soldering!*
 
-* A commodore serial interface cable (from your favourite supplier or auction site).
+* A Commodore serial interface cable (from your favourite supplier or auction site).
 * 6 female dupont patch cables, or tear off a strip of 6 wires from a ribbon cable with female dupont connectors. About 5-10cm in length. (suppliers as above).
 * A 6-way mains cable connector block (or 6 connectors cut from a strip of 10). (Your local hardware store or online).
 * A multimeter or an electrical continuity testing (LED) screwdriver to test the wiring.
@@ -60,7 +60,9 @@ Here is another view of the connector - this is looking into the pins from the o
 *If you have a soldering iron and some heat shrink sleeving, you can do away with the cable block and make a neater cable.*
 
 Another variant is to prepare the half-Commodore cable as above and attach a 6-way female dupont connector to the bare wire end, to match the order that the wires need to connect to the ESP32. This looks neat, but does need a crimp tool and crimp connectors. Also, be aware that the pins used on the ESP32 board may change so the connector is no longer wired to match.
- 
+
+<img width="322" alt="Cable with dupont socket" src="https://github.com/idolpx/meatloaf/assets/19429471/04d16b98-6ee7-46e7-bbc3-5729c6b9dabf">
+
 ## 3D Print A Case (optional)
 
 To keep your Meatloaf device safe and cool, 3d print this case. 
