@@ -20,6 +20,8 @@ After It connects, it will persist on future reboots. To verify you're connected
 
 Loading software from Meatloaf is very easy. You simply load programs as you would from a regular Commodore disk drive, with a few additions depending on where or how the files are stored. If you've changed your drive number in the configuration, please substitute the examples below with your chosen device.
 
+**A note about loading:** Currently Meatloaf _loads programs at the same speed_ as a regular Commodore disk drive. Jiffy Dos or other fast load routines are currently be worked implemented. Please keep this in mind when loading software. To view the progress of your software loading operation, you can use a terminal application to view what your Meatloaf device is up to. Learn how [here](https://github.com/idolpx/meatloaf/wiki/Troubleshooting-Meatloaf#monitor-meatloaf).
+
 ### Loading a program from a web server
 
     LOAD"HTTPS://LOADRUN64.COM/D64/SNOW.PRG",8
