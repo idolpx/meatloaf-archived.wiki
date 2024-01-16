@@ -6,7 +6,7 @@ Meatloaf using the D32 Pro is a very simple setup, however, sometimes assembling
 
 The first and best thing to do **first** is to connect Meatloaf to your computer and watch the debug window. You can initiate a connection by finding the COM port Meatloaf is using on your computer and creating a serial connection.
 
-There are free terminal programs such as Putty that can assist.
+There are free terminal programs such as [Putty](https://www.putty.org/) that can assist.
 
 ![putty](https://github.com/idolpx/meatloaf/assets/15715523/0258571d-1135-4fb5-baed-a8e18e902c47)
 
