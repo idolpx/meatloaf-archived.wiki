@@ -23,7 +23,7 @@ Also, you can view which IP address Meatloaf is using. You can put this address 
 
 ## Analyze the operations
 
-Using the monitor window, you can view what happens you load programs. If you note "Stream not found" then there may be an issue with the paths to your files or the naming.
+Using the monitor window, you can view what happens you load programs. If you note "Stream not found", there may be an issue with the paths to your files or the naming.
 
 On the device there is a **reset button**. Utilize that to watch the boot sequence to make sure there are no errors or issues.
 
