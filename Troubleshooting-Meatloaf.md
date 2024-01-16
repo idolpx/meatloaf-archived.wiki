@@ -27,6 +27,6 @@ Using the monitor window, you can view what happens you load programs. If you no
 On the device there is a **reset button**. Utilize that to watch the boot sequence to make sure there are no errors or issues.
 
 ## Check your hardware
-Some of the most common issues seen on the support discord channel are wiring issues. _Check for solder blobs_. Further, make sure you have the correct orienation when soldering the Din connectors. Some others are faulty IEC ports on the computers (they're old) and USB power concerns. When in doubt, reach out for help at the Meatloaf ER clinic on the support channel in [Discord](https://discord.gg/FwJUe8kQpS). 
+Some of the most common issues seen on the support discord channel are wiring issues. _Check for solder blobs_. Further, make sure you have the correct orienation when soldering the Din connectors. Some other reported issues are faulty IEC ports on the computers (they're old) and USB power problems. When in doubt, reach out for help at the Meatloaf ER clinic on the support channel in [Discord](https://discord.gg/FwJUe8kQpS). 
 
 
