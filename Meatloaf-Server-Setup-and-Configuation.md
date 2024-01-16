@@ -1,4 +1,6 @@
-One of the powerful features of the Meatloaf project is the ability to host files on your own server. You would only need some accessible server space and a web server running Apache or IIS. IIS configurations require PHP. **T**his is only needed if you want to host files on a server.  **This isn't required for using a Meatloaf device.**
+One of the powerful features of the Meatloaf project is the ability to host files on your own server. You would only need some accessible server space and a web server running Apache or IIS. IIS configurations require PHP. 
+
+> **T**his is only needed if you want to host files on a server.  **This isn't required for using a Meatloaf device.**
 
 ## The Server Script
 Download this PHP script and place it in the folder where your program files are located. Rename the script to index.php
@@ -88,7 +90,7 @@ After the script is installed and the mimetypes set up, you can now utilize your
 
     LOAD "https://<your-server-name>/<your-file-directory>",8
 
-Note: Soon you will be able to add a short name to the Meatloaf master listing to allow easier access to your server. Stay Tuned.
+> **Note:** Soon you will be able to add a short name to the Meatloaf master listing to allow easier access to your server. Stay Tuned.
 
 ### Verify Your Mime Types
 To verify that your mime types are installed correctly, drop a .d64 or other supported type into your files directory. You should be able to directly link to the file via your server, which will attempt a download from your browser. If you get a 404 error, your mime types may not have been enabled.
