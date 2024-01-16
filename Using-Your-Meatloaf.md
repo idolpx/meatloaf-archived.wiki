@@ -97,3 +97,11 @@ Here's how you navigate the user interface.
 
 
 ## Connect to BBSes
+
+Meatloaf is capable of connecting to BBS's OVER IEC! There is a modified version of PTERM on the Meatloaf server. You can load it after connecting to the internet by typing this:
+
+    LOAD"ML:PTERM",8,1
+
+From here you can connect to the BBSes listed or add your own.
+
+![PXL_20231229_180124649](https://github.com/idolpx/meatloaf/assets/15715523/954e73ce-6cff-4661-a2ea-04d191acc522)
