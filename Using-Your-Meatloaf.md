@@ -55,6 +55,8 @@ Load a D64 image on your own Windows/Samba server (all known CBM image formats s
 
 ### Load from a compressed archive
 
+Meatloaf can load files from WITHIN compressed archives!
+
 Load a program straight from a D64 image residing inside ZIP archive that is located somewhere on the Internet:
 
     LOAD"HTTP://C64WAREZ.NET/DROPZONE/FRESH_WAREZ.ZIP/GTA64.D64/START.PRG",8
