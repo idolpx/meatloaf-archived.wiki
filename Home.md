@@ -24,3 +24,5 @@ This page will show you how to set up your own [Meatloaf server](https://github.
 ## Advancing your Meatloaf
 Here is where you can learn how to program your Meatloaf device to [work with JSON from external APIs](https://github.com/idolpx/meatloaf/wiki/JSON-Support), Using WEBDAV to manipulate files on your Meatloaf on your network, use a **browser plugin to send Commodore programs to your Meatloaf device** and some advanced features still in progress.
 
+## Troubleshooting
+Cant get things to work? Try here.
