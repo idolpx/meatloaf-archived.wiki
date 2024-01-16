@@ -22,7 +22,7 @@ Here you will find [everything your Meatloaf can do](https://github.com/idolpx/m
 This page will show you how to set up your own [Meatloaf server](https://github.com/idolpx/meatloaf/wiki/Meatloaf-Server-Setup-and-Configuation) to feed it an ever increasing list of games/utilities/demos and fun stuff. **Wanna visually track the ISS real time on your Commodore 64 ?** Let me show you how.
 
 ## Advanced Meatloaf Operations
-Here is where you can learn how to program your Meatloaf device to [work with JSON from external APIs](https://github.com/idolpx/meatloaf/wiki/Advanced-Meatloaf-Operations), Using WEBDAV to manipulate files on your Meatloaf on your network, use a **browser plugin to send Commodore programs to your Meatloaf device** and some advanced features still in progress.
+Here is where you can learn how to program your Meatloaf device to [work with JSON from external APIs](https://github.com/idolpx/meatloaf/wiki/Advanced-Meatloaf-Operations), Using WEBDAV to manipulate files on your Meatloaf on your network, use a **[browser plugin](https://github.com/idolpx/meatloaf/wiki/Advanced-Meatloaf-Operations#browser-extension) to send Commodore programs to your Meatloaf device** and some advanced features still in progress.
 
 ## Troubleshooting
 Cant get things to work? Try [here](https://github.com/idolpx/meatloaf/wiki/Troubleshooting-Meatloaf).
