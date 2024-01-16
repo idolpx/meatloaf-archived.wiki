@@ -21,7 +21,7 @@ Also, you can view which IP address Meatloaf is using. You can put this address 
 
 ![Firefox](https://github.com/idolpx/meatloaf/assets/15715523/73513d91-6c71-478c-8e05-e6d2d6f160cf)
 
-## Watch the operations
+## Analyze the operations
 
 Using the monitor window, you can view what happens you load programs. If you note "Stream not found" then there may be an issue with the paths to your files or the naming.
 
