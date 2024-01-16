@@ -24,7 +24,7 @@ Also, you can view which IP address Meatloaf is using. You can put this address 
 
 Using the monitor window, you can view what happens you load programs. If you note "Stream not found" then there may be an issue with the paths to your files or the naming.
 
-On the device there is a **reset button**. Utilize that to watch the boot sequence to make sure there are errors or issues.
+On the device there is a **reset button**. Utilize that to watch the boot sequence to make sure there are no errors or issues.
 
 ## Check your hardware
 Some of the most common issues seen on the support discord channel are wiring issues. _Check for solder blobs_. Make sure you have the correct orienation when soldering the Din connectors. Some others are faulty IEC ports on the computers (they're old) and USB power concerns. When in doubt, reach out for help at the Meatloaf ER clinic on the support channel in [Discord](https://discord.gg/FwJUe8kQpS). 
