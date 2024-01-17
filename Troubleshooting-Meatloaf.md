@@ -1,4 +1,4 @@
-# Tell me where it hurts
+# Tell us where it hurts
 
 Meatloaf using the D32 Pro is a very simple setup, however, sometimes assembling one does not go as planned. Here's how some things you can do to narrow down the issue.
 
