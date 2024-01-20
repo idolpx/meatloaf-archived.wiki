@@ -95,4 +95,4 @@ After the script is installed and the mimetypes set up, you can now utilize your
 ### Verify Your Mime Types
 To verify that your mime types are installed correctly, drop a .d64 or other supported type into your files directory. You should be able to directly link to the file via your server, which will attempt a download from your browser. If you get a 404 error, your mime types may not have been enabled.
 
-If you get stuck, jump on the Meatloaf discord for assistance.
+If you get stuck, jump on the Meatloaf [discord](https://discord.gg/FwJUe8kQpS) for assistance.
