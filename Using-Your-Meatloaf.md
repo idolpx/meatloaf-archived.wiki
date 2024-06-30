@@ -109,3 +109,15 @@ Meatloaf is capable of connecting to BBS's OVER IEC! There is a modified version
 From here you can connect to the BBSes listed or add your own.
 
 ![PXL_20231229_180124649](https://github.com/idolpx/meatloaf/assets/15715523/954e73ce-6cff-4661-a2ea-04d191acc522)
+
+## WEBDAV
+
+Yes, you can connect to your meatloaf device using WEBDAV (Web-based Distributed Authoring and Versioning). This allows you to manage files on your Meatloaf device over your network.
+
+Simply find the IP address assigned to your device after connecting to your network, then enter
+
+    http://X.X.X.X/dav 
+or
+    http://meatloaf.local/dav
+
+This will connect you to th eSD card (yes, you need an SD installed) on the device. How cool is that.
