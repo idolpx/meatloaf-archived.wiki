@@ -63,6 +63,14 @@ Load a program straight from a D64 image residing inside ZIP archive that is loc
 
     LOAD"HTTP://C64WAREZ.NET/DROPZONE/FRESH_WAREZ.ZIP/GTA64.D64/START.PRG",8
 
+### Some other things to try from the Meatloaf server
+
+    LOAD"ML:C64ROBOTS",8,1
+    LOAD"ML:BASIC",8
+    LOAD"ML:GAME*",8,1
+    LOAD"ML:GOTD", 8,1
+    LOAD"ML:OLDTOWER",8,1
+
 ## Traverse your file system
 To navigate the file structure of your meatloaf device or any server set up to stream content to Meatloaf, you can use these commands to move through directories.
 
