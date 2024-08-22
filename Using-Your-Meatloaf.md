@@ -7,7 +7,7 @@ You have been patient and acquired the parts from China (or nearer to home) and 
 ## Connect to your WiFi
 If you configured your platformio.ini file, you can skip this step, however if you need to connect to your WiFi, use the following Commodore BASIC command:
 
-    OPEN1,30,15,"SETSSID:MYSSID,MYPASSWORD";CLOSE1
+    OPEN1,30,15,"SETSSID:MYSSID,MYPASSWORD":CLOSE1
 
 Replace MYSSID and MYPASSWORD with your SSID and Password
 If your SSID/PASSWORD includes characters you can't type on a Commodore keyboard you can URL Encode those characters and Meatloaf will decode them automatically.
