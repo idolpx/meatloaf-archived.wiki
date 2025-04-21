@@ -2,7 +2,7 @@
 
 You have been patient and acquired the parts from China (or nearer to home) and built and tested your device. Now we're going to show you what it can do.
 
-![BeFunky-collage](https://github.com/idolpx/meatloaf/assets/15715523/e3423faa-e72c-4bbe-aece-d955c2208029)
+![BeFunky-collage](https://github.com/idolpx/meatloaf-archived/assets/15715523/e3423faa-e72c-4bbe-aece-d955c2208029)
 
 ## Connect to your WiFi
 If you configured your platformio.ini file, you can skip this step, however if you need to connect to your WiFi, use the following Commodore BASIC command:
@@ -75,7 +75,7 @@ Load a program straight from a D64 image residing inside ZIP archive that is loc
 To navigate the file structure of your meatloaf device or any server set up to stream content to Meatloaf, you can use these commands to move through directories.
 
 
-![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
+![358564664_1021743049184249_4704976295639054573_n](https://github.com/idolpx/meatloaf-archived/assets/15715523/af28a94c-e16b-434c-b954-b4ab5e199b0f)
 
 ## FB64 File Browser
 
@@ -105,7 +105,7 @@ Here's how you navigate the user interface.
     [BACK SPACE]        = Exit dir
     [ESC]               = Reset
 
-![PXL_20231229_050144804](https://github.com/idolpx/meatloaf/assets/15715523/df15992b-e4b1-4ce5-b4f2-24e0d258e174)
+![PXL_20231229_050144804](https://github.com/idolpx/meatloaf-archived/assets/15715523/df15992b-e4b1-4ce5-b4f2-24e0d258e174)
 
 
 ## Connect to BBSs
@@ -116,7 +116,7 @@ Meatloaf is capable of connecting to BBS's OVER IEC! There is a modified version
 
 From here you can connect to the BBSes listed or add your own.
 
-![PXL_20231229_180124649](https://github.com/idolpx/meatloaf/assets/15715523/954e73ce-6cff-4661-a2ea-04d191acc522)
+![PXL_20231229_180124649](https://github.com/idolpx/meatloaf-archived/assets/15715523/954e73ce-6cff-4661-a2ea-04d191acc522)
 
 ## WEBDAV
 
@@ -135,5 +135,5 @@ or
 
 This will connect you to the SD card (yes, you need an SD installed) on the device. How cool is that.
 
-![image](https://github.com/idolpx/meatloaf/assets/15715523/a656f463-8bf8-4c19-b6ce-375049b6b56a)
+![image](https://github.com/idolpx/meatloaf-archived/assets/15715523/a656f463-8bf8-4c19-b6ce-375049b6b56a)
 

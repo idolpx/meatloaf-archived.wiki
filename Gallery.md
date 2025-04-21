@@ -6,7 +6,7 @@ Lolin D32 Pro on perfboard to give room for extra circuitry and features as they
 
 The IEC serial cable is routed through sets of header pins which have extra rows for signal sniffing, and the wirewrapping to the board pins allows for the connections to be redone if the pin config is changed.
 
-<img width="600" alt="Meatloaf" src="https://github.com/idolpx/meatloaf/assets/19429471/fd648ccc-423e-49e9-a98d-118c2c3cec70">
+<img width="600" alt="Meatloaf" src="https://github.com/idolpx/meatloaf-archived/assets/19429471/fd648ccc-423e-49e9-a98d-118c2c3cec70">
 
 
 ***

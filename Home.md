@@ -1,5 +1,5 @@
 
-![meatloaf logo](https://github.com/idolpx/meatloaf/assets/15715523/cf9ebfb3-8545-426f-bef6-3e56600291eb)
+![meatloaf logo](https://github.com/idolpx/meatloaf-archived/assets/15715523/cf9ebfb3-8545-426f-bef6-3e56600291eb)
 
 # Welcome to the Meatloaf Wiki.
 
